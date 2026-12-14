@@ -1,4 +1,3 @@
-
 --// Flurry’s Auto Farmer
 
 local AR = {on = false}   -- shared between the two parts
